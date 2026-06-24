@@ -1,0 +1,252 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --color-leaf: var(--leaf);
+  --color-deep: var(--deep);
+}
+
+:root {
+  --radius: 0.75rem;
+
+  /* Deep forest green + gold corporate palette */
+  --background: oklch(0.99 0.005 120);
+  --foreground: oklch(0.18 0.03 160);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.03 160);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.03 160);
+
+  --primary: oklch(0.38 0.09 155); /* deep forest */
+  --primary-foreground: oklch(0.98 0.01 120);
+
+  --secondary: oklch(0.95 0.02 140);
+  --secondary-foreground: oklch(0.25 0.06 155);
+
+  --muted: oklch(0.96 0.01 140);
+  --muted-foreground: oklch(0.48 0.02 155);
+
+  --accent: oklch(0.78 0.15 85); /* warm gold */
+  --accent-foreground: oklch(0.2 0.04 155);
+
+  --destructive: oklch(0.55 0.22 28);
+  --destructive-foreground: oklch(0.98 0 0);
+
+  --border: oklch(0.9 0.015 140);
+  --input: oklch(0.92 0.015 140);
+  --ring: oklch(0.5 0.12 155);
+
+  --gold: oklch(0.78 0.15 85);
+  --leaf: oklch(0.62 0.18 145);
+  --deep: oklch(0.22 0.05 160);
+
+  --gradient-hero: linear-gradient(
+    135deg,
+    oklch(0.22 0.05 160 / 0.92) 0%,
+    oklch(0.38 0.09 155 / 0.7) 60%,
+    oklch(0.62 0.18 145 / 0.35) 100%
+  );
+  --gradient-leaf: linear-gradient(135deg, oklch(0.62 0.18 145) 0%, oklch(0.38 0.09 155) 100%);
+  --gradient-gold: linear-gradient(135deg, oklch(0.82 0.16 90) 0%, oklch(0.7 0.17 70) 100%);
+  --gradient-surface: linear-gradient(180deg, oklch(0.99 0.005 120) 0%, oklch(0.96 0.02 140) 100%);
+  --gradient-dark: linear-gradient(135deg, oklch(0.18 0.04 160) 0%, oklch(0.28 0.07 155) 100%);
+
+  --shadow-elegant: 0 20px 50px -20px oklch(0.38 0.09 155 / 0.35);
+  --shadow-soft: 0 10px 30px -15px oklch(0.22 0.05 160 / 0.2);
+  --shadow-glow: 0 0 40px oklch(0.62 0.18 145 / 0.35);
+  --shadow-gold: 0 12px 40px -10px oklch(0.78 0.15 85 / 0.45);
+}
+
+.dark {
+  --background: oklch(0.14 0.03 160);
+  --foreground: oklch(0.97 0.01 120);
+  --card: oklch(0.2 0.04 160);
+  --card-foreground: oklch(0.97 0.01 120);
+  --popover: oklch(0.2 0.04 160);
+  --popover-foreground: oklch(0.97 0.01 120);
+  --primary: oklch(0.7 0.16 145);
+  --primary-foreground: oklch(0.14 0.03 160);
+  --secondary: oklch(0.25 0.05 160);
+  --secondary-foreground: oklch(0.97 0.01 120);
+  --muted: oklch(0.25 0.05 160);
+  --muted-foreground: oklch(0.7 0.02 140);
+  --accent: oklch(0.78 0.15 85);
+  --accent-foreground: oklch(0.14 0.03 160);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.6 0.15 145);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+@utility container-x {
+  margin-inline: auto;
+  max-width: 80rem;
+  padding-inline: 1.25rem;
+  @media (min-width: 768px) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility text-gradient-leaf {
+  color: var(--color-leaf);
+}
+
+@utility text-gradient-gold {
+  color: var(--color-gold);
+}
+
+@utility bg-gradient-hero {
+  background: var(--color-primary);
+}
+
+@utility bg-gradient-leaf {
+  background: var(--color-leaf);
+}
+
+@utility bg-gradient-dark {
+  background: var(--color-deep);
+}
+
+@utility shadow-elegant {
+  box-shadow: none;
+}
+
+@utility shadow-soft {
+  box-shadow: none;
+}
+
+@utility shadow-glow {
+  box-shadow: none;
+}
+
+@utility shadow-gold {
+  box-shadow: none;
+}
+
+@utility card-3d {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2xl);
+  box-shadow: none;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  transform-style: preserve-3d;
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: none;
+  }
+}
+
+@utility glass {
+  background: color-mix(in oklab, var(--color-background) 70%, transparent);
+  backdrop-filter: blur(14px) saturate(140%);
+  border: 1px solid color-mix(in oklab, var(--color-foreground) 8%, transparent);
+}
+
+@utility glass-dark {
+  background: color-mix(in oklab, oklch(0.14 0.03 160) 60%, transparent);
+  backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid oklch(1 0 0 / 12%);
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+@keyframes glow-pulse {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-float {
+  animation: float-y 6s ease-in-out infinite;
+}
+.animate-glow-pulse {
+  animation: glow-pulse 4s ease-in-out infinite;
+}
+.animate-spin-slow {
+  animation: spin-slow 24s linear infinite;
+}
+
+.hover-lift {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: none;
+}
