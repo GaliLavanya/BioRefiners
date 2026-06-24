@@ -24,7 +24,9 @@ export function PageHeader({
           {title}
         </h1>
         {description && (
-          <p className="mt-5 max-w-2xl text-lg text-primary-foreground/75">{description}</p>
+          <p className="mt-5 max-w-2xl text-lg text-primary-foreground/75">
+            {description}
+          </p>
         )}
         {children && <div className="mt-8">{children}</div>}
       </div>
@@ -60,7 +62,9 @@ export function SectionHeading({
   align?: "left" | "center";
 }) {
   return (
-    <div className={`mb-12 max-w-3xl ${align === "center" ? "mx-auto text-center" : ""}`}>
+    <div
+      className={`mb-12 max-w-3xl ${align === "center" ? "mx-auto text-center" : ""}`}
+    >
       {eyebrow && (
         <div className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-leaf">
           {eyebrow}
@@ -70,7 +74,9 @@ export function SectionHeading({
         {title}
       </h2>
       {description && (
-        <p className="mt-4 text-base text-muted-foreground sm:text-lg">{description}</p>
+        <p className="mt-4 text-base text-muted-foreground sm:text-lg">
+          {description}
+        </p>
       )}
     </div>
   );
@@ -92,7 +98,9 @@ export function FeatureCard({
           <Icon className="h-6 w-6" />
         </div>
         <h3 className="font-display text-lg font-semibold">{title}</h3>
-        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{description}</p>
+        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          {description}
+        </p>
       </div>
     </div>
   );

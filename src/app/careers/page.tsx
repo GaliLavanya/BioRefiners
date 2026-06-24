@@ -1,5 +1,14 @@
 import { PageHeader, Section, SectionHeading } from "@/components/site/Section";
-import { Wrench, Microscope, Brain, Cog, Sprout, Leaf, CloudRain, Briefcase } from "lucide-react";
+import {
+  Wrench,
+  Microscope,
+  Brain,
+  Cog,
+  Sprout,
+  Leaf,
+  CloudRain,
+  Briefcase,
+} from "lucide-react";
 
 export const metadata = {
   title: "Careers — BioRefiners",
@@ -28,7 +37,8 @@ export default function Careers() {
         eyebrow="Careers"
         title={
           <>
-            Join India's <span className="text-accent">circular economy</span> revolution
+            Join India's <span className="text-accent">circular economy</span>{" "}
+            revolution
           </>
         }
         description="We're hiring across eight disciplines — engineers, scientists, operators and builders ready to turn waste into wealth at national scale."
@@ -44,7 +54,9 @@ export default function Careers() {
               <div className="mx-auto mb-4 grid h-14 w-14 place-items-center rounded-2xl bg-leaf transition-transform group-hover:scale-110 text-primary-foreground">
                 <r.icon className="h-7 w-7" />
               </div>
-              <h3 className="font-display text-base font-semibold">{r.title}</h3>
+              <h3 className="font-display text-base font-semibold">
+                {r.title}
+              </h3>
               <p className="mt-1 text-xs text-muted-foreground">Open roles</p>
             </div>
           ))}

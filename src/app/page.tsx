@@ -25,7 +25,11 @@ import {
 import heroImg from "@/assets/hero-biorefinery-natural.png";
 import circularImg from "@/assets/circular-natural.png";
 import productsImg from "@/assets/products-natural.png";
-import { Section, SectionHeading, FeatureCard } from "@/components/site/Section";
+import {
+  Section,
+  SectionHeading,
+  FeatureCard,
+} from "@/components/site/Section";
 
 const STATS = [
   { value: "10M+", label: "Tons Waste Processed", icon: Recycle },
@@ -150,11 +154,13 @@ export default function Home() {
           <h1 className="max-w-4xl text-balance text-4xl font-bold leading-[1.02] sm:text-6xl lg:text-7xl">
             Transforming <span className="text-accent">Waste</span> into Wealth.
             <br className="hidden sm:block" />
-            Building India's <span className="text-accent">Circular Bioeconomy</span> Future.
+            Building India's{" "}
+            <span className="text-accent">Circular Bioeconomy</span> Future.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-primary-foreground/85">
-            Converting agricultural waste, food waste, municipal waste, and industrial bio-residues
-            into sustainable products, renewable energy, carbon assets, and economic opportunities.
+            Converting agricultural waste, food waste, municipal waste, and
+            industrial bio-residues into sustainable products, renewable energy,
+            carbon assets, and economic opportunities.
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
@@ -180,7 +186,10 @@ export default function Home() {
           {/* Stat strip */}
           <div className="mt-16 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/15 bg-white/5 backdrop-blur sm:grid-cols-3 lg:grid-cols-6">
             {STATS.map((s) => (
-              <div key={s.label} className="bg-white/[0.02] px-4 py-5 text-center">
+              <div
+                key={s.label}
+                className="bg-white/[0.02] px-4 py-5 text-center"
+              >
                 <div className="font-display text-2xl font-bold text-accent sm:text-3xl">
                   {s.value}
                 </div>
@@ -201,12 +210,14 @@ export default function Home() {
               The Opportunity
             </div>
             <h2 className="mt-3 text-balance text-3xl font-bold sm:text-5xl">
-              India's Largest <span className="text-leaf">Untapped Resource</span>
+              India's Largest{" "}
+              <span className="text-leaf">Untapped Resource</span>
             </h2>
             <p className="mt-5 text-lg text-muted-foreground">
               Every year India generates more than{" "}
-              <strong className="text-foreground">1 billion tons</strong> of organic biomass and
-              waste. Most of it is burned, dumped or lost — polluting soil, water and air.
+              <strong className="text-foreground">1 billion tons</strong> of
+              organic biomass and waste. Most of it is burned, dumped or lost —
+              polluting soil, water and air.
             </p>
             <ul className="mt-6 space-y-3">
               {[
@@ -239,7 +250,9 @@ export default function Home() {
               <div className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
                 Annual Biomass
               </div>
-              <div className="font-display text-3xl font-bold text-leaf">1B+ tons</div>
+              <div className="font-display text-3xl font-bold text-leaf">
+                1B+ tons
+              </div>
             </div>
           </div>
         </div>
@@ -259,7 +272,12 @@ export default function Home() {
           />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {SOLUTIONS.map((s) => (
-              <FeatureCard key={s.title} icon={s.icon} title={s.title} description={s.desc} />
+              <FeatureCard
+                key={s.title}
+                icon={s.icon}
+                title={s.title}
+                description={s.desc}
+              />
             ))}
           </div>
           <div className="mt-10 text-center">
@@ -321,11 +339,13 @@ export default function Home() {
               Our Products
             </div>
             <h2 className="mt-3 text-balance text-3xl font-bold sm:text-5xl">
-              From bio-waste to <span className="text-accent">high-value</span> products
+              From bio-waste to <span className="text-accent">high-value</span>{" "}
+              products
             </h2>
             <p className="mt-4 text-lg text-primary-foreground/75">
-              Eight product lines spanning agriculture, animal feed, energy and carbon markets —
-              each traceable, certified and built for export-grade quality.
+              Eight product lines spanning agriculture, animal feed, energy and
+              carbon markets — each traceable, certified and built for
+              export-grade quality.
             </p>
           </div>
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -337,8 +357,12 @@ export default function Home() {
                 <div className="mb-4 inline-grid h-12 w-12 place-items-center rounded-xl bg-accent">
                   <p.icon className="h-6 w-6 text-accent-foreground" />
                 </div>
-                <h3 className="font-display text-lg font-semibold">{p.title}</h3>
-                <p className="mt-2 text-sm text-primary-foreground/70">{p.desc}</p>
+                <h3 className="font-display text-lg font-semibold">
+                  {p.title}
+                </h3>
+                <p className="mt-2 text-sm text-primary-foreground/70">
+                  {p.desc}
+                </p>
               </div>
             ))}
           </div>
@@ -353,12 +377,13 @@ export default function Home() {
               Technology
             </div>
             <h2 className="mt-3 text-balance text-3xl font-bold sm:text-5xl">
-              <span className="text-leaf">BioRefiners OS</span> — the operating system for circular
-              economy
+              <span className="text-leaf">BioRefiners OS</span> — the operating
+              system for circular economy
             </h2>
             <p className="mt-5 text-lg text-muted-foreground">
-              A unified platform connecting waste generators, collectors, processors and buyers —
-              with real-time traceability, ESG reporting, AI forecasting and carbon intelligence.
+              A unified platform connecting waste generators, collectors,
+              processors and buyers — with real-time traceability, ESG
+              reporting, AI forecasting and carbon intelligence.
             </p>
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
               {[
@@ -388,7 +413,10 @@ export default function Home() {
               <div className="absolute inset-8 rounded-full border border-dashed border-leaf/30 animate-spin-slow" />
               <div
                 className="absolute inset-16 rounded-full border border-dashed border-accent/30 animate-spin-slow"
-                style={{ animationDirection: "reverse", animationDuration: "30s" }}
+                style={{
+                  animationDirection: "reverse",
+                  animationDuration: "30s",
+                }}
               />
               <div className="absolute left-1/2 top-1/2 grid h-24 w-24 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-leaf">
                 <Cpu className="h-10 w-10 text-primary-foreground" />
@@ -420,11 +448,12 @@ export default function Home() {
           <div className="relative grid items-center gap-8 lg:grid-cols-[2fr_1fr]">
             <div>
               <h2 className="text-balance text-3xl font-bold sm:text-5xl">
-                Let's build a <span className="text-accent">circular future</span> together.
+                Let's build a{" "}
+                <span className="text-accent">circular future</span> together.
               </h2>
               <p className="mt-4 max-w-xl text-primary-foreground/85">
-                Partner with India's leading circular bioeconomy platform — for governments,
-                corporates, FPOs and investors.
+                Partner with India's leading circular bioeconomy platform — for
+                governments, corporates, FPOs and investors.
               </p>
             </div>
             <div className="flex flex-wrap gap-3 lg:justify-end">

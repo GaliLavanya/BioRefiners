@@ -1,5 +1,14 @@
 import { PageHeader, Section, SectionHeading } from "@/components/site/Section";
-import { Wheat, Trash2, Beef, Milk, Building2, Factory, Award, ChevronRight } from "lucide-react";
+import {
+  Wheat,
+  Trash2,
+  Beef,
+  Milk,
+  Building2,
+  Factory,
+  Award,
+  ChevronRight,
+} from "lucide-react";
 
 export const metadata = {
   title: "Solutions — BioRefiners",
@@ -17,7 +26,11 @@ const SOLUTIONS = [
     title: "Agricultural Waste Management",
     challenge:
       "India generates 500M+ tons of crop residue annually. Farmers often burn it — no buyers, high transport cost, no local processing.",
-    impact: ["Air pollution & soil degradation", "Carbon emissions", "Economic losses"],
+    impact: [
+      "Air pollution & soil degradation",
+      "Carbon emissions",
+      "Economic losses",
+    ],
     solution: [
       "Village collection centers",
       "Regional processing hubs",
@@ -33,7 +46,12 @@ const SOLUTIONS = [
     title: "Food Waste Management",
     challenge:
       "Hotels, restaurants, supermarkets and food processors generate enormous food waste — high disposal costs, odor, regulatory burden and methane emissions.",
-    impact: ["Disposal costs", "Odor issues", "Compliance burden", "Methane emissions"],
+    impact: [
+      "Disposal costs",
+      "Odor issues",
+      "Compliance burden",
+      "Methane emissions",
+    ],
     solution: [
       "Collection network",
       "BSF processing",
@@ -49,7 +67,11 @@ const SOLUTIONS = [
     title: "Poultry Waste Management",
     challenge:
       "Poultry farms generate large volumes of litter and by-products that require compliant, sustainable processing.",
-    impact: ["Environmental concerns", "Disposal logistics", "Biosecurity risk"],
+    impact: [
+      "Environmental concerns",
+      "Disposal logistics",
+      "Biosecurity risk",
+    ],
     solution: [
       "Litter collection",
       "BSF protein conversion",
@@ -64,7 +86,12 @@ const SOLUTIONS = [
     challenge:
       "Dairy effluent and by-products represent both an environmental liability and an unrecovered nutrient stream.",
     impact: ["Water pollution", "Methane emissions", "Lost nutrients"],
-    solution: ["Effluent processing", "Nutrient recovery", "Biogas generation", "Energy reuse"],
+    solution: [
+      "Effluent processing",
+      "Nutrient recovery",
+      "Biogas generation",
+      "Energy reuse",
+    ],
   },
   {
     icon: Building2,
@@ -72,7 +99,12 @@ const SOLUTIONS = [
     title: "Municipal Waste Management",
     challenge:
       "Municipalities face landfill overflow, rising collection costs, methane emissions and public-health concerns.",
-    impact: ["Landfill overflow", "Rising costs", "Methane emissions", "Public health"],
+    impact: [
+      "Landfill overflow",
+      "Rising costs",
+      "Methane emissions",
+      "Public health",
+    ],
     solution: [
       "Waste segregation",
       "Organic processing",
@@ -89,7 +121,12 @@ const SOLUTIONS = [
     challenge:
       "Industrial bio-residues require compliant, traceable and economically viable processing at scale.",
     impact: ["Compliance pressure", "Disposal cost", "Reputation risk"],
-    solution: ["On-site processing", "Resource recovery", "ESG reporting", "Carbon accounting"],
+    solution: [
+      "On-site processing",
+      "Resource recovery",
+      "ESG reporting",
+      "Carbon accounting",
+    ],
   },
   {
     icon: Award,
@@ -97,7 +134,11 @@ const SOLUTIONS = [
     title: "Carbon Solutions",
     challenge:
       "Organizations need measurable, verifiable pathways to net-zero — from emissions accounting to credit monetization.",
-    impact: ["Net-zero commitments", "Disclosure requirements", "Stakeholder demand"],
+    impact: [
+      "Net-zero commitments",
+      "Disclosure requirements",
+      "Stakeholder demand",
+    ],
     solution: [
       "Carbon removal projects",
       "Methane reduction",
@@ -115,7 +156,8 @@ export default function Solutions() {
         eyebrow="Solutions"
         title={
           <>
-            Seven waste streams. <span className="text-accent">One platform.</span>
+            Seven waste streams.{" "}
+            <span className="text-accent">One platform.</span>
           </>
         }
         description="End-to-end solutions that convert organic waste into products, energy and carbon assets — designed for governments, corporates and producers."
@@ -147,11 +189,17 @@ export default function Solutions() {
                     <h3 className="text-xs font-semibold uppercase tracking-wider text-leaf">
                       The Challenge
                     </h3>
-                    <p className="mt-2 text-sm text-muted-foreground">{s.challenge}</p>
+                    <p className="mt-2 text-sm text-muted-foreground">
+                      {s.challenge}
+                    </p>
                     <ul className="mt-4 space-y-1.5 text-sm">
                       {s.impact.map((i) => (
-                        <li key={i} className="flex items-center gap-2 text-muted-foreground">
-                          <span className="h-1.5 w-1.5 rounded-full bg-destructive" /> {i}
+                        <li
+                          key={i}
+                          className="flex items-center gap-2 text-muted-foreground"
+                        >
+                          <span className="h-1.5 w-1.5 rounded-full bg-destructive" />{" "}
+                          {i}
                         </li>
                       ))}
                     </ul>
@@ -183,21 +231,24 @@ export default function Solutions() {
             eyebrow="Rural Cleanliness Program"
             title={
               <>
-                Cleaner Villages. <span className="text-leaf">Healthier Communities.</span>
+                Cleaner Villages.{" "}
+                <span className="text-leaf">Healthier Communities.</span>
               </>
             }
             description="BioRefiners works directly with local rural institutions to establish waste-free environments and self-sustaining micro-bioeconomies."
           />
           <div className="mb-8 p-6 bg-card border border-border rounded-3xl">
-            <h3 className="font-display text-xl font-bold mb-3">Our Collaborations</h3>
+            <h3 className="font-display text-xl font-bold mb-3">
+              Our Collaborations
+            </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
               We coordinate with{" "}
               <strong className="text-foreground">
-                Panchayats, Self-Help Groups (SHGs), Farmer Producer Organizations (FPOs), Farmer
-                Groups, and Rural Entrepreneurs
+                Panchayats, Self-Help Groups (SHGs), Farmer Producer
+                Organizations (FPOs), Farmer Groups, and Rural Entrepreneurs
               </strong>{" "}
-              to implement distributed, local waste processing networks. This transfers economic
-              value directly back to the villages.
+              to implement distributed, local waste processing networks. This
+              transfers economic value directly back to the villages.
             </p>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
@@ -231,8 +282,12 @@ export default function Solutions() {
                   <div className="text-xs font-semibold text-leaf uppercase tracking-wider mb-2">
                     0{i + 1}
                   </div>
-                  <h4 className="font-display text-base font-bold mb-2">{c.title}</h4>
-                  <p className="text-xs text-muted-foreground leading-relaxed">{c.desc}</p>
+                  <h4 className="font-display text-base font-bold mb-2">
+                    {c.title}
+                  </h4>
+                  <p className="text-xs text-muted-foreground leading-relaxed">
+                    {c.desc}
+                  </p>
                 </div>
               </div>
             ))}

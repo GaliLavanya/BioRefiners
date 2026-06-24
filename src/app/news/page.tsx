@@ -79,7 +79,8 @@ export default function News() {
         eyebrow="News & Insights"
         title={
           <>
-            Ideas powering the <span className="text-accent">circular transition</span>
+            Ideas powering the{" "}
+            <span className="text-accent">circular transition</span>
           </>
         }
         description="Research, perspectives and updates from the front lines of India's bioeconomy."

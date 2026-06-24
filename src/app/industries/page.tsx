@@ -1,5 +1,14 @@
 import { PageHeader, Section } from "@/components/site/Section";
-import { Wheat, Beef, Fish, Milk, Factory, Building2, Cpu, Leaf } from "lucide-react";
+import {
+  Wheat,
+  Beef,
+  Fish,
+  Milk,
+  Factory,
+  Building2,
+  Cpu,
+  Leaf,
+} from "lucide-react";
 
 export const metadata = {
   title: "Industries — BioRefiners",
@@ -60,7 +69,8 @@ export default function Industries() {
         eyebrow="Industries"
         title={
           <>
-            Built for the sectors driving <span className="text-accent">India's transition</span>
+            Built for the sectors driving{" "}
+            <span className="text-accent">India's transition</span>
           </>
         }
         description="From smallholder farms to smart cities — eight industries powered by our circular platform."

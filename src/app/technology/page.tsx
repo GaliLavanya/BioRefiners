@@ -69,8 +69,8 @@ export default function Technology() {
         eyebrow="Technology"
         title={
           <>
-            <span className="text-accent">BioRefiners OS</span> — the operating system for circular
-            economy
+            <span className="text-accent">BioRefiners OS</span> — the operating
+            system for circular economy
           </>
         }
         description="A unified platform connecting waste generators, processors, buyers and regulators — with traceability, AI and carbon intelligence built in."
@@ -91,7 +91,9 @@ export default function Technology() {
               <div className="mb-4 inline-grid h-11 w-11 place-items-center rounded-xl bg-leaf text-primary-foreground">
                 <m.icon className="h-5 w-5" />
               </div>
-              <h3 className="font-display text-base font-semibold">{m.title}</h3>
+              <h3 className="font-display text-base font-semibold">
+                {m.title}
+              </h3>
               <p className="mt-2 text-sm text-muted-foreground">{m.desc}</p>
             </div>
           ))}

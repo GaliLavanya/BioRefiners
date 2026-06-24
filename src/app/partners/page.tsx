@@ -1,6 +1,12 @@
 import Link from "next/link";
 import { PageHeader, Section, SectionHeading } from "@/components/site/Section";
-import { Landmark, Building2, FlaskConical, Users, ArrowRight } from "lucide-react";
+import {
+  Landmark,
+  Building2,
+  FlaskConical,
+  Users,
+  ArrowRight,
+} from "lucide-react";
 
 export const metadata = {
   title: "Partners — BioRefiners",
@@ -68,14 +74,18 @@ export default function Partners() {
         eyebrow="Partners"
         title={
           <>
-            Building the <span className="text-accent">circular network</span> together
+            Building the <span className="text-accent">circular network</span>{" "}
+            together
           </>
         }
         description="From central ministries to village SHGs — every layer of India's economy has a role in the bioeconomy we're building."
       />
 
       <Section>
-        <SectionHeading eyebrow="Our Network" title="Partnership across every layer" />
+        <SectionHeading
+          eyebrow="Our Network"
+          title="Partnership across every layer"
+        />
         <div className="grid gap-5 md:grid-cols-2">
           {GROUPS.map((g) => (
             <div
@@ -88,7 +98,10 @@ export default function Partners() {
               <h3 className="font-display text-xl font-semibold">{g.title}</h3>
               <ul className="mt-4 grid grid-cols-1 gap-1.5 sm:grid-cols-2">
                 {g.items.map((i) => (
-                  <li key={i} className="flex items-center gap-2 text-sm text-muted-foreground">
+                  <li
+                    key={i}
+                    className="flex items-center gap-2 text-sm text-muted-foreground"
+                  >
                     <span className="h-1.5 w-1.5 rounded-full bg-leaf" /> {i}
                   </li>
                 ))}
@@ -98,7 +111,9 @@ export default function Partners() {
         </div>
 
         <div className="mt-12 rounded-3xl bg-primary p-10 text-center text-primary-foreground">
-          <h3 className="font-display text-2xl font-bold sm:text-3xl">Ready to partner with us?</h3>
+          <h3 className="font-display text-2xl font-bold sm:text-3xl">
+            Ready to partner with us?
+          </h3>
           <p className="mt-2 text-primary-foreground/85">
             Let's design the right collaboration model together.
           </p>

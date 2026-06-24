@@ -1,5 +1,14 @@
 import { PageHeader, Section } from "@/components/site/Section";
-import { Sprout, Beaker, Bug, Droplets, Leaf, Zap, Award, Layers } from "lucide-react";
+import {
+  Sprout,
+  Beaker,
+  Bug,
+  Droplets,
+  Leaf,
+  Zap,
+  Award,
+  Layers,
+} from "lucide-react";
 import productsImg from "@/assets/products-natural.png";
 
 export const metadata = {
@@ -17,13 +26,23 @@ const PRODUCTS = [
     icon: Sprout,
     title: "Organic Fertilizers",
     tagline: "Improve soil health naturally",
-    items: ["Enriched Compost", "Granular Organic Fertilizer", "Vermicompost", "Soil Conditioners"],
+    items: [
+      "Enriched Compost",
+      "Granular Organic Fertilizer",
+      "Vermicompost",
+      "Soil Conditioners",
+    ],
   },
   {
     icon: Beaker,
     title: "Bio-Stimulants",
     tagline: "Plant growth, the natural way",
-    items: ["Microbial Inoculants", "Seaweed Extracts", "Humic Acid Blends", "Root Boosters"],
+    items: [
+      "Microbial Inoculants",
+      "Seaweed Extracts",
+      "Humic Acid Blends",
+      "Root Boosters",
+    ],
   },
   {
     icon: Bug,
@@ -35,13 +54,23 @@ const PRODUCTS = [
     icon: Droplets,
     title: "BSF Oil",
     tagline: "Premium lipid co-product",
-    items: ["Animal Nutrition", "Industrial Applications", "Biofuels", "Cosmetics"],
+    items: [
+      "Animal Nutrition",
+      "Industrial Applications",
+      "Biofuels",
+      "Cosmetics",
+    ],
   },
   {
     icon: Leaf,
     title: "Biochar",
     tagline: "Carbon-rich soil amendment",
-    items: ["Higher Yields", "Water Retention", "Carbon Sequestration", "Long-term Soil Health"],
+    items: [
+      "Higher Yields",
+      "Water Retention",
+      "Carbon Sequestration",
+      "Long-term Soil Health",
+    ],
   },
   {
     icon: Zap,
@@ -53,7 +82,12 @@ const PRODUCTS = [
     icon: Award,
     title: "Carbon Credits",
     tagline: "Sustainability as revenue",
-    items: ["Carbon Removal", "Methane Reduction", "Regenerative Agriculture", "Biochar Projects"],
+    items: [
+      "Carbon Removal",
+      "Methane Reduction",
+      "Regenerative Agriculture",
+      "Biochar Projects",
+    ],
   },
   {
     icon: Layers,
@@ -70,7 +104,8 @@ export default function Products() {
         eyebrow="Products"
         title={
           <>
-            From bio-waste to <span className="text-accent">high-value</span> outputs
+            From bio-waste to <span className="text-accent">high-value</span>{" "}
+            outputs
           </>
         }
         description="Eight product lines spanning agriculture, animal feed, energy and carbon markets — traceable, certified and built for export-grade quality."

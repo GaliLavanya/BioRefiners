@@ -58,7 +58,11 @@ const SDGS = [
   { icon: Droplets, label: "Clean Water", image: sdgCleanWater },
   { icon: Sun, label: "Affordable Clean Energy", image: sdgCleanEnergy },
   { icon: Briefcase, label: "Decent Work", image: sdgDecentWork },
-  { icon: Recycle, label: "Responsible Consumption", image: sdgResponsibleConsumption },
+  {
+    icon: Recycle,
+    label: "Responsible Consumption",
+    image: sdgResponsibleConsumption,
+  },
   { icon: CloudRain, label: "Climate Action", image: sdgClimateAction },
   { icon: Leaf, label: "Life on Land", image: sdgLifeOnLand },
   { icon: HeartHandshake, label: "Partnerships", image: sdgPartnerships },
@@ -90,7 +94,9 @@ export default function Impact() {
               className="relative overflow-hidden p-8 bg-card border border-border rounded-2xl"
             >
               <p.icon className="h-8 w-8 text-leaf" />
-              <h3 className="mt-4 font-display text-xl font-semibold">{p.title}</h3>
+              <h3 className="mt-4 font-display text-xl font-semibold">
+                {p.title}
+              </h3>
               <p className="mt-2 text-sm text-muted-foreground">{p.desc}</p>
             </div>
           ))}
@@ -103,7 +109,10 @@ export default function Impact() {
             align="center"
             title={
               <>
-                Contributing to <span className="text-leaf">8 Sustainable Development Goals</span>
+                Contributing to{" "}
+                <span className="text-leaf">
+                  8 Sustainable Development Goals
+                </span>
               </>
             }
             description="Our work measurably advances global goals for people and planet."

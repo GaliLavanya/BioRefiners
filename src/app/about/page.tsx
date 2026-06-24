@@ -1,4 +1,9 @@
-import { PageHeader, Section, SectionHeading, FeatureCard } from "@/components/site/Section";
+import {
+  PageHeader,
+  Section,
+  SectionHeading,
+  FeatureCard,
+} from "@/components/site/Section";
 import { Compass, Eye, Rocket, Users, Sparkles } from "lucide-react";
 import agImg from "@/assets/about-natural.png";
 
@@ -32,18 +37,21 @@ export default function About() {
               eyebrow="Our Story"
               title={
                 <>
-                  From challenge to <span className="text-leaf">circular platform</span>
+                  From challenge to{" "}
+                  <span className="text-leaf">circular platform</span>
                 </>
               }
             />
             <p className="text-base leading-relaxed text-muted-foreground">
-              India faces one of the world's largest waste and biomass management challenges. At the
-              same time, agriculture, animal feed, renewable energy and carbon markets are demanding
-              sustainable resources at unprecedented scale.
+              India faces one of the world's largest waste and biomass
+              management challenges. At the same time, agriculture, animal feed,
+              renewable energy and carbon markets are demanding sustainable
+              resources at unprecedented scale.
             </p>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-              BioRefiners was founded to build the bridge — the country's largest circular
-              bioeconomy platform where every waste stream becomes a valuable resource.
+              BioRefiners was founded to build the bridge — the country's
+              largest circular bioeconomy platform where every waste stream
+              becomes a valuable resource.
             </p>
           </div>
           <div className="relative overflow-hidden rounded-3xl border border-border">
@@ -66,16 +74,18 @@ export default function About() {
               <Eye className="h-8 w-8 text-leaf" />
               <h3 className="mt-4 font-display text-2xl font-bold">Vision</h3>
               <p className="mt-3 text-muted-foreground">
-                To become the world's leading circular bioeconomy platform — transforming waste into
-                sustainable products, carbon assets and economic opportunity.
+                To become the world's leading circular bioeconomy platform —
+                transforming waste into sustainable products, carbon assets and
+                economic opportunity.
               </p>
             </div>
             <div className="relative overflow-hidden p-8 bg-card border border-border rounded-2xl">
               <Compass className="h-8 w-8 text-leaf" />
               <h3 className="mt-4 font-display text-2xl font-bold">Mission</h3>
               <p className="mt-3 text-muted-foreground">
-                To process over 10 million tons of organic waste annually and create measurable
-                environmental, social and economic impact across India.
+                To process over 10 million tons of organic waste annually and
+                create measurable environmental, social and economic impact
+                across India.
               </p>
             </div>
           </div>
@@ -148,7 +158,9 @@ export default function About() {
               <p className="text-xs font-semibold text-leaf uppercase tracking-wider mt-1">
                 {m.role}
               </p>
-              <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{m.bio}</p>
+              <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                {m.bio}
+              </p>
             </div>
           ))}
         </div>
@@ -192,7 +204,9 @@ export default function About() {
                 <p className="text-xs font-semibold text-leaf uppercase tracking-wider mt-1">
                   {a.role}
                 </p>
-                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{a.desc}</p>
+                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                  {a.desc}
+                </p>
               </div>
             ))}
           </div>

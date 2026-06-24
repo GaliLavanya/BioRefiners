@@ -1,6 +1,14 @@
 import Link from "next/link";
 import { PageHeader, Section, SectionHeading } from "@/components/site/Section";
-import { TrendingUp, Globe2, Building2, Leaf, Zap, Recycle, ArrowRight } from "lucide-react";
+import {
+  TrendingUp,
+  Globe2,
+  Building2,
+  Leaf,
+  Zap,
+  Recycle,
+  ArrowRight,
+} from "lucide-react";
 
 export const metadata = {
   title: "Investors — BioRefiners",
@@ -23,8 +31,14 @@ const PILLARS = [
 const STAGES = [
   { stage: "Seed", desc: "Pilot programs and initial deployments." },
   { stage: "Series A", desc: "Scaling biorefineries and platform technology." },
-  { stage: "Strategic Partnerships", desc: "Corporate and government co-investment." },
-  { stage: "Project Investments", desc: "Asset-level investment into individual biorefineries." },
+  {
+    stage: "Strategic Partnerships",
+    desc: "Corporate and government co-investment.",
+  },
+  {
+    stage: "Project Investments",
+    desc: "Asset-level investment into individual biorefineries.",
+  },
   {
     stage: "Carbon Infrastructure",
     desc: "Long-duration carbon removal & methane reduction assets.",
@@ -38,14 +52,18 @@ export default function Investors() {
         eyebrow="Investors"
         title={
           <>
-            Investing in the future of <span className="text-accent">circular economy</span>
+            Investing in the future of{" "}
+            <span className="text-accent">circular economy</span>
           </>
         }
         description="BioRefiners is building a scalable platform across six high-growth verticals — at the intersection of climate, agriculture and technology."
       />
 
       <Section>
-        <SectionHeading eyebrow="Six Pillars" title="Where capital builds long-term value" />
+        <SectionHeading
+          eyebrow="Six Pillars"
+          title="Where capital builds long-term value"
+        />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {PILLARS.map((p) => (
             <div
@@ -55,7 +73,9 @@ export default function Investors() {
               <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-leaf text-primary-foreground">
                 <p.icon className="h-6 w-6" />
               </div>
-              <div className="font-display text-lg font-semibold">{p.label}</div>
+              <div className="font-display text-lg font-semibold">
+                {p.label}
+              </div>
             </div>
           ))}
         </div>
@@ -71,7 +91,9 @@ export default function Investors() {
                 <div className="font-display text-xs font-semibold uppercase tracking-wider text-leaf">
                   Stage {i + 1}
                 </div>
-                <h3 className="mt-2 font-display text-xl font-bold">{s.stage}</h3>
+                <h3 className="mt-2 font-display text-xl font-bold">
+                  {s.stage}
+                </h3>
                 <p className="mt-2 text-sm text-muted-foreground">{s.desc}</p>
               </div>
             ))}

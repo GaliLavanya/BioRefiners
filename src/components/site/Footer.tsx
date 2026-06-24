@@ -42,8 +42,8 @@ export function Footer() {
               <Logo />
             </div>
             <p className="mt-4 max-w-sm text-sm text-primary-foreground/70">
-              Transforming waste into wealth. Building India's circular bioeconomy across
-              agriculture, municipalities, and industry.
+              Transforming waste into wealth. Building India's circular
+              bioeconomy across agriculture, municipalities, and industry.
             </p>
           </div>
 
@@ -71,7 +71,9 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-primary-foreground/60 sm:flex-row sm:items-center">
-          <div>© {new Date().getFullYear()} BioRefiners. All rights reserved.</div>
+          <div>
+            © {new Date().getFullYear()} BioRefiners. All rights reserved.
+          </div>
           <div className="flex gap-6">
             <a href="#">Privacy</a>
             <a href="#">Terms</a>

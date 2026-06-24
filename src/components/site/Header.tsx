@@ -37,7 +37,9 @@ export function Header() {
                 key={item.to}
                 href={item.to}
                 className={`rounded-full px-2 py-1 text-xs xl:text-sm font-medium transition-colors hover:bg-secondary hover:text-foreground whitespace-nowrap ${
-                  active ? "bg-secondary text-foreground" : "text-muted-foreground"
+                  active
+                    ? "bg-secondary text-foreground"
+                    : "text-muted-foreground"
                 }`}
               >
                 {item.label}

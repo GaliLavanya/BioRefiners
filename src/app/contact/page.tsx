@@ -1,7 +1,15 @@
 "use client";
 
 import { PageHeader, Section } from "@/components/site/Section";
-import { Send, Handshake, Building2, Sprout, Landmark, TrendingUp, Leaf } from "lucide-react";
+import {
+  Send,
+  Handshake,
+  Building2,
+  Sprout,
+  Landmark,
+  TrendingUp,
+  Leaf,
+} from "lucide-react";
 import { useState, useEffect } from "react";
 
 const REASONS = [
@@ -115,14 +123,17 @@ export default function Contact() {
       if (!response.ok) {
         const errJson = await response.json().catch(() => null);
         throw new Error(
-          errJson?.error || "Failed to submit form. Please check your connection and try again.",
+          errJson?.error ||
+            "Failed to submit form. Please check your connection and try again.",
         );
       }
 
       setSent(true);
     } catch (err) {
       const errorMessage =
-        err instanceof Error ? err.message : "An unexpected error occurred. Please try again.";
+        err instanceof Error
+          ? err.message
+          : "An unexpected error occurred. Please try again.";
       setError(errorMessage);
     } finally {
       setIsSubmitting(false);
@@ -135,7 +146,9 @@ export default function Contact() {
         eyebrow="Contact"
         title={
           <>
-            Let's build a <span className="text-gradient-gold">circular future</span> together.
+            Let's build a{" "}
+            <span className="text-gradient-gold">circular future</span>{" "}
+            together.
           </>
         }
         description="Tell us about your waste, your land, your city or your investment thesis — we'll get back within 48 hours."
@@ -144,7 +157,9 @@ export default function Contact() {
       <Section>
         <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
           <div>
-            <h3 className="font-display text-xl font-semibold">I'm interested in…</h3>
+            <h3 className="font-display text-xl font-semibold">
+              I'm interested in…
+            </h3>
             <div className="mt-4 grid grid-cols-2 gap-2">
               {REASONS.map((r) => (
                 <div
@@ -165,12 +180,14 @@ export default function Contact() {
               </div>
               <h3 className="font-display text-xl font-bold">Message Sent!</h3>
               <p className="text-sm text-muted-foreground max-w-sm">
-                Thank you for reaching out. Our team will review your message and get back to you
-                within 48 hours.
+                Thank you for reaching out. Our team will review your message
+                and get back to you within 48 hours.
               </p>
               <div className="text-xs text-muted-foreground bg-secondary/50 px-4 py-2 rounded-full mt-2">
                 Form will automatically reset in{" "}
-                <span className="font-semibold text-leaf animate-pulse">{countdown}s</span>
+                <span className="font-semibold text-leaf animate-pulse">
+                  {countdown}s
+                </span>
               </div>
               <button
                 type="button"
@@ -185,7 +202,11 @@ export default function Contact() {
               </button>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} noValidate className="card-3d space-y-4 p-5 sm:p-8">
+            <form
+              onSubmit={handleSubmit}
+              noValidate
+              className="card-3d space-y-4 p-5 sm:p-8"
+            >
               {error && (
                 <div className="p-4 rounded-xl border border-red-500/20 bg-red-500/10 text-red-600 text-xs font-medium">
                   {error}
@@ -276,7 +297,8 @@ export default function Contact() {
                 disabled={isSubmitting}
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-leaf px-6 py-3 text-sm font-semibold text-primary-foreground transition hover:-translate-y-0.5 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0"
               >
-                {isSubmitting ? "Sending..." : "Send message"} <Send className="h-4 w-4" />
+                {isSubmitting ? "Sending..." : "Send message"}{" "}
+                <Send className="h-4 w-4" />
               </button>
             </form>
           )}
@@ -321,7 +343,11 @@ function Field({
             : "border-border focus:border-leaf focus:ring-leaf/30"
         }`}
       />
-      {error && <span className="mt-1 block text-[11px] text-red-500 font-medium">{error}</span>}
+      {error && (
+        <span className="mt-1 block text-[11px] text-red-500 font-medium">
+          {error}
+        </span>
+      )}
     </div>
   );
 }
