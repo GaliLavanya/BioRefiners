@@ -22,69 +22,54 @@ import {
   BarChart3,
   ShieldCheck,
 } from "lucide-react";
-import heroImg from "@/assets/hero-biorefinery-natural.png";
 import circularImg from "@/assets/circular-natural.png";
+import { HeroCarousel } from "@/components/site/HeroCarousel";
 import productsImg from "@/assets/products-natural.png";
+import flow1 from "@/assets/1.png";
+import flow2 from "@/assets/2.png";
+import flow3 from "@/assets/3.png";
+import flow4 from "@/assets/4.png";
+import flow5 from "@/assets/5.png";
+import flow6 from "@/assets/6.png";
+import techFlowchartImg from "@/assets/technology flowchart.png";
 import {
   Section,
   SectionHeading,
   FeatureCard,
 } from "@/components/site/Section";
 
-const STATS = [
-  { value: "10M+", label: "Tons Waste Processed", icon: Recycle },
-  { value: "1M", label: "Farmers Impacted", icon: Users },
-  { value: "500", label: "Processing Centers", icon: Factory },
-  { value: "100", label: "BioRefineries", icon: Building2 },
-  { value: "5M", label: "Carbon Credits", icon: Award },
-  { value: "100K", label: "Green Jobs", icon: TrendingUp },
-];
+const FLOW_IMAGES = [flow1, flow2, flow3, flow4, flow5, flow6];
 
 const SOLUTIONS = [
   {
     icon: Wheat,
     title: "Agricultural Waste Processing",
-    desc: "Village collection and regional hubs converting agricultural crop residue into valuable products and additional farmer income.",
+    desc: "Converting crop residue into valuable products and additional farmer income.",
   },
   {
     icon: Trash2,
     title: "Food Waste Management",
-    desc: "Collection networks, BSF processing, and commercial composting programs for zero-waste cities.",
+    desc: "BSF processing and composting programs for zero-waste cities.",
   },
   {
     icon: Beef,
     title: "Poultry & Dairy Waste Solutions",
-    desc: "Sustainable litter and dairy effluent management with nutrient recovery and bio-energy generation.",
+    desc: "Sustainable litter and dairy effluent management with nutrient recovery.",
   },
   {
     icon: Building2,
     title: "Municipal Organic Waste Processing",
-    desc: "Smart segregation, bio-CNG generation, and landfill redirection for municipal corporations.",
+    desc: "Smart segregation and landfill redirection for municipal corporations.",
   },
   {
     icon: Award,
     title: "Carbon Credit Development",
-    desc: "Registering, monitoring, and monetizing carbon removals and methane reduction credits.",
-  },
-  {
-    icon: Leaf,
-    title: "Biochar Production",
-    desc: "Thermochemically converting crop residues into high-density carbon-rich soil amendments for water retention and sequestration.",
-  },
-  {
-    icon: Recycle,
-    title: "BSF Protein Production",
-    desc: "Using Black Soldier Fly larvae to convert organic food waste into premium protein for feed and aquaculture.",
+    desc: "Registering, monitoring, and monetizing carbon removals and methane credits.",
   },
   {
     icon: Zap,
     title: "Renewable Energy Generation",
-    desc: "Biogas, bioelectricity, and process heat production from organic waste streams.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "ESG Reporting & Sustainability Solutions",
-    desc: "Traceability engine providing audit-grade ESG metrics and sustainability compliance reporting.",
+    desc: "Biogas, bioelectricity, and green energy from organic waste streams.",
   },
 ];
 
@@ -133,74 +118,8 @@ const FLOW = [
 export default function Home() {
   return (
     <>
-      {/* HERO */}
-      <section className="relative isolate overflow-hidden">
-        <div className="absolute inset-0">
-          <img
-            src={heroImg.src}
-            alt="BioRefiners facility at golden hour"
-            width={1920}
-            height={1280}
-            className="h-full w-full object-cover"
-          />
-          <div className="absolute inset-0 bg-primary/80" />
-        </div>
-
-        <div className="container-x relative z-10 flex min-h-[88vh] flex-col justify-center py-24 text-primary-foreground">
-          <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-medium uppercase tracking-wider backdrop-blur">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent animate-glow-pulse" />
-            India's Circular Bioeconomy Platform
-          </div>
-          <h1 className="max-w-4xl text-balance text-4xl font-bold leading-[1.02] sm:text-6xl lg:text-7xl">
-            Transforming <span className="text-accent">Waste</span> into Wealth.
-            <br className="hidden sm:block" />
-            Building India's{" "}
-            <span className="text-accent">Circular Bioeconomy</span> Future.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg text-primary-foreground/85">
-            Converting agricultural waste, food waste, municipal waste, and
-            industrial bio-residues into sustainable products, renewable energy,
-            carbon assets, and economic opportunities.
-          </p>
-          <div className="mt-10 flex flex-wrap gap-3">
-            <Link
-              href="/solutions"
-              className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground transition hover:-translate-y-0.5"
-            >
-              Explore Solutions <ArrowRight className="h-4 w-4" />
-            </Link>
-            <Link
-              href="/partners"
-              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold backdrop-blur transition hover:bg-white/20"
-            >
-              Become a Partner
-            </Link>
-            <Link
-              href="/investors"
-              className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-primary-foreground/90 hover:text-accent"
-            >
-              Invest in BioRefiners <ChevronRight className="h-4 w-4" />
-            </Link>
-          </div>
-
-          {/* Stat strip */}
-          <div className="mt-16 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/15 bg-white/5 backdrop-blur sm:grid-cols-3 lg:grid-cols-6">
-            {STATS.map((s) => (
-              <div
-                key={s.label}
-                className="bg-white/[0.02] px-4 py-5 text-center"
-              >
-                <div className="font-display text-2xl font-bold text-accent sm:text-3xl">
-                  {s.value}
-                </div>
-                <div className="mt-1 text-[11px] uppercase tracking-wider text-primary-foreground/70">
-                  {s.label}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* HERO CAROUSEL */}
+      <HeroCarousel />
 
       {/* INDIA'S LARGEST RESOURCE */}
       <Section>
@@ -303,21 +222,42 @@ export default function Home() {
           }
           description="From village collection center to carbon market — one continuous chain of value."
         />
-        <div className="relative">
-          <div className="absolute left-0 right-0 top-1/2 hidden h-px -translate-y-1/2 bg-leaf lg:block" />
-          <div className="relative grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
-            {FLOW.map((step, i) => (
-              <div
-                key={step}
-                className="relative flex flex-col items-center gap-3 p-5 text-center bg-card border border-border rounded-2xl"
-              >
-                <div className="grid h-10 w-10 place-items-center rounded-full bg-leaf font-display font-bold text-primary-foreground">
-                  {i + 1}
+        <div className="relative grid gap-8 grid-cols-1 lg:grid-cols-6">
+          {FLOW.map((step, i) => (
+            <div key={step} className="relative flex flex-col">
+              <div className="relative flex flex-col bg-card border border-border rounded-2xl overflow-hidden transition-all duration-300 h-full">
+                {/* Image Container (aspect-square) */}
+                <div className="relative aspect-square overflow-hidden bg-white/10">
+                  <img
+                    src={FLOW_IMAGES[i].src}
+                    alt={step}
+                    loading="lazy"
+                    className="h-full w-full object-cover"
+                  />
                 </div>
-                <div className="font-display text-sm font-semibold">{step}</div>
+                {/* Content */}
+                <div className="p-4 flex items-center justify-center min-h-[60px] text-center">
+                  <div className="font-display text-sm font-semibold">
+                    {step}
+                  </div>
+                </div>
               </div>
-            ))}
-          </div>
+
+              {/* Desktop Connecting Arrow (Right) */}
+              {i < 5 && (
+                <div className="absolute top-1/2 -translate-y-1/2 left-[calc(100%+6px)] w-5 h-5 hidden lg:flex items-center justify-center z-10 text-leaf">
+                  <ArrowRight className="h-5 w-5 animate-pulse" />
+                </div>
+              )}
+
+              {/* Mobile/Tablet Connecting Arrow (Down) */}
+              {i < 5 && (
+                <div className="absolute top-[calc(100%+6px)] left-1/2 -translate-x-1/2 w-5 h-5 flex lg:hidden items-center justify-center z-10 text-leaf">
+                  <ArrowRight className="h-5 w-5 rotate-90 animate-pulse" />
+                </div>
+              )}
+            </div>
+          ))}
         </div>
       </Section>
 
@@ -408,35 +348,14 @@ export default function Home() {
               Explore the platform <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-          <div className="relative">
-            <div className="relative bg-card border border-border rounded-2xl aspect-square overflow-hidden p-8">
-              <div className="absolute inset-8 rounded-full border border-dashed border-leaf/30 animate-spin-slow" />
-              <div
-                className="absolute inset-16 rounded-full border border-dashed border-accent/30 animate-spin-slow"
-                style={{
-                  animationDirection: "reverse",
-                  animationDuration: "30s",
-                }}
+          <div className="relative flex justify-center items-center lg:justify-end">
+            <div className="relative w-full max-w-[450px] overflow-hidden rounded-2xl border border-border bg-white/20 aspect-[2/3]">
+              <img
+                src={techFlowchartImg.src}
+                alt="BioRefiners OS Technology Flowchart"
+                loading="lazy"
+                className="h-full w-full object-cover"
               />
-              <div className="absolute left-1/2 top-1/2 grid h-24 w-24 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-leaf">
-                <Cpu className="h-10 w-10 text-primary-foreground" />
-              </div>
-              {[Recycle, Leaf, Award, Zap, Sprout, Globe2].map((Icon, i) => {
-                const angle = (i * 60 * Math.PI) / 180;
-                const r = 38;
-                return (
-                  <div
-                    key={i}
-                    className="absolute grid h-12 w-12 place-items-center rounded-xl bg-card border border-border"
-                    style={{
-                      left: `calc(50% + ${Math.cos(angle) * r}% - 24px)`,
-                      top: `calc(50% + ${Math.sin(angle) * r}% - 24px)`,
-                    }}
-                  >
-                    <Icon className="h-5 w-5 text-leaf" />
-                  </div>
-                );
-              })}
             </div>
           </div>
         </div>

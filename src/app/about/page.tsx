@@ -18,6 +18,14 @@ export const metadata = {
 };
 
 export default function About() {
+  const getInitials = (name: string) => {
+    const parts = name.split(" ").filter((p) => !p.includes("."));
+    if (parts.length >= 2) {
+      return (parts[0][0] + parts[1][0]).toUpperCase();
+    }
+    return name.slice(0, 2).toUpperCase();
+  };
+
   return (
     <>
       <PageHeader
@@ -152,9 +160,18 @@ export default function About() {
           ].map((m) => (
             <div
               key={m.name}
-              className="relative overflow-hidden p-6 bg-card border border-border rounded-2xl"
+              className="group relative overflow-hidden p-6 bg-card border border-border rounded-2xl hover:shadow-soft hover:-translate-y-1 cursor-pointer transition-all duration-300"
             >
-              <h3 className="font-display text-lg font-bold">{m.name}</h3>
+              {/* Initials-based Avatar with gradient ring */}
+              <div className="relative mb-6 h-14 w-14 flex items-center justify-center rounded-full bg-gradient-to-br from-leaf to-accent p-[2px] shadow-sm group-hover:scale-105 transition-transform duration-300">
+                <div className="h-full w-full rounded-full bg-card flex items-center justify-center text-sm font-bold text-foreground">
+                  {getInitials(m.name)}
+                </div>
+              </div>
+
+              <h3 className="font-display text-lg font-bold transition-colors duration-300 group-hover:text-leaf">
+                {m.name}
+              </h3>
               <p className="text-xs font-semibold text-leaf uppercase tracking-wider mt-1">
                 {m.role}
               </p>
@@ -198,9 +215,18 @@ export default function About() {
             ].map((a) => (
               <div
                 key={a.name}
-                className="relative overflow-hidden p-6 bg-card border border-border rounded-2xl"
+                className="group relative overflow-hidden p-6 bg-card border border-border rounded-2xl hover:shadow-soft hover:-translate-y-1 cursor-pointer transition-all duration-300"
               >
-                <h3 className="font-display text-lg font-bold">{a.name}</h3>
+                {/* Initials-based Avatar with gradient ring */}
+                <div className="relative mb-6 h-14 w-14 flex items-center justify-center rounded-full bg-gradient-to-br from-leaf to-accent p-[2px] shadow-sm group-hover:scale-105 transition-transform duration-300">
+                  <div className="h-full w-full rounded-full bg-card flex items-center justify-center text-sm font-bold text-foreground">
+                    {getInitials(a.name)}
+                  </div>
+                </div>
+
+                <h3 className="font-display text-lg font-bold transition-colors duration-300 group-hover:text-leaf">
+                  {a.name}
+                </h3>
                 <p className="text-xs font-semibold text-leaf uppercase tracking-wider mt-1">
                   {a.role}
                 </p>

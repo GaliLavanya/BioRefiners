@@ -83,18 +83,24 @@ export default function Technology() {
           description="Built for scale, compliance and transparency across India's circular value chain."
         />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {MODULES.map((m) => (
+          {MODULES.map((m, idx) => (
             <div
               key={m.title}
-              className="relative overflow-hidden p-6 bg-card border border-border rounded-2xl"
+              className="group relative overflow-hidden p-6 bg-card border border-border rounded-2xl hover:shadow-soft hover:-translate-y-1.5 cursor-pointer transition-all duration-500 opacity-0 animate-fadeIn"
+              style={{
+                animationDelay: `${(idx + 1) * 100}ms`,
+                animationFillMode: "forwards",
+              }}
             >
-              <div className="mb-4 inline-grid h-11 w-11 place-items-center rounded-xl bg-leaf text-primary-foreground">
+              <div className="mb-4 inline-grid h-11 w-11 place-items-center rounded-xl bg-leaf/10 text-leaf transition-transform duration-300 group-hover:scale-110">
                 <m.icon className="h-5 w-5" />
               </div>
-              <h3 className="font-display text-base font-semibold">
+              <h3 className="font-display text-base font-semibold transition-colors duration-300 group-hover:text-leaf">
                 {m.title}
               </h3>
-              <p className="mt-2 text-sm text-muted-foreground">{m.desc}</p>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                {m.desc}
+              </p>
             </div>
           ))}
         </div>

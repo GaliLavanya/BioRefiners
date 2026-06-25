@@ -12,6 +12,7 @@ import {
   Droplets,
   HeartHandshake,
 } from "lucide-react";
+
 import sdgZeroHunger from "@/assets/sdg-zero-hunger.png";
 import sdgCleanWater from "@/assets/sdg-clean-water.png";
 import sdgCleanEnergy from "@/assets/sdg-clean-energy.png";
@@ -91,13 +92,15 @@ export default function Impact() {
           {PROGRAMS.map((p) => (
             <div
               key={p.title}
-              className="relative overflow-hidden p-8 bg-card border border-border rounded-2xl"
+              className="group relative overflow-hidden p-8 bg-card border border-border rounded-2xl hover:shadow-soft hover:-translate-y-1 cursor-pointer transition-all duration-300"
             >
-              <p.icon className="h-8 w-8 text-leaf" />
-              <h3 className="mt-4 font-display text-xl font-semibold">
+              <p.icon className="h-8 w-8 text-leaf transition-transform duration-300 group-hover:scale-110" />
+              <h3 className="mt-4 font-display text-xl font-semibold transition-colors duration-300 group-hover:text-leaf">
                 {p.title}
               </h3>
-              <p className="mt-2 text-sm text-muted-foreground">{p.desc}</p>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                {p.desc}
+              </p>
             </div>
           ))}
         </div>
@@ -117,17 +120,21 @@ export default function Impact() {
             }
             description="Our work measurably advances global goals for people and planet."
           />
+
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {SDGS.map((s) => (
               <div
                 key={s.label}
-                className="relative overflow-hidden rounded-2xl border border-border group h-48 flex flex-col justify-end p-6"
+                className="relative overflow-hidden rounded-2xl border border-border group h-48 flex flex-col justify-end p-6 hover:shadow-soft hover:-translate-y-1 cursor-pointer transition-all duration-300"
               >
                 <img
                   src={s.image.src}
                   alt={s.label}
-                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                 />
+
+                {/* Vignette Overlay for Title Readability */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent transition-opacity duration-300 group-hover:opacity-90" />
 
                 <div className="relative z-10 flex flex-col items-start gap-2">
                   <div className="grid h-8 w-8 place-items-center rounded-lg bg-accent text-accent-foreground">

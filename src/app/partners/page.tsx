@@ -8,6 +8,12 @@ import {
   ArrowRight,
 } from "lucide-react";
 
+// Import partner-specific unique images
+import govImg from "@/assets/Government Partnerships.png";
+import corpImg from "@/assets/Corporate Partnerships.png";
+import researchImg from "@/assets/Research & Innovation Partners.png";
+import partnerImg from "@/assets/Partner.png";
+
 export const metadata = {
   title: "Partners — BioRefiners",
   description:
@@ -21,6 +27,7 @@ const GROUPS = [
   {
     icon: Landmark,
     title: "Government Partnerships",
+    image: govImg,
     items: [
       "Municipal Corporations",
       "State Governments",
@@ -34,6 +41,7 @@ const GROUPS = [
   {
     icon: Building2,
     title: "Corporate Partnerships",
+    image: corpImg,
     items: [
       "ESG Programs",
       "Waste Management",
@@ -45,6 +53,7 @@ const GROUPS = [
   {
     icon: FlaskConical,
     title: "Research & Innovation",
+    image: researchImg,
     items: [
       "Agricultural Universities",
       "Research Institutions",
@@ -56,6 +65,7 @@ const GROUPS = [
   {
     icon: Users,
     title: "Become a Partner",
+    image: partnerImg,
     items: [
       "Entrepreneurs",
       "SHGs & FPOs",
@@ -86,26 +96,44 @@ export default function Partners() {
           eyebrow="Our Network"
           title="Partnership across every layer"
         />
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid gap-8 md:grid-cols-2">
           {GROUPS.map((g) => (
             <div
               key={g.title}
-              className="relative overflow-hidden p-8 bg-card border border-border rounded-2xl"
+              className="group relative overflow-hidden bg-card border border-border rounded-2xl hover:shadow-soft hover:-translate-y-1 cursor-pointer transition-all duration-300"
             >
-              <div className="mb-4 inline-grid h-12 w-12 place-items-center rounded-xl bg-leaf text-primary-foreground">
-                <g.icon className="h-6 w-6" />
+              {/* Cover Image (Fully Visible, aspect matching diagram) */}
+              <div className="relative aspect-[3/2] overflow-hidden bg-white/20">
+                <img
+                  src={g.image.src}
+                  alt={g.title}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                />
               </div>
-              <h3 className="font-display text-xl font-semibold">{g.title}</h3>
-              <ul className="mt-4 grid grid-cols-1 gap-1.5 sm:grid-cols-2">
-                {g.items.map((i) => (
-                  <li
-                    key={i}
-                    className="flex items-center gap-2 text-sm text-muted-foreground"
-                  >
-                    <span className="h-1.5 w-1.5 rounded-full bg-leaf" /> {i}
-                  </li>
-                ))}
-              </ul>
+
+              {/* Content */}
+              <div className="p-8">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="p-2.5 bg-secondary/80 rounded-xl text-leaf">
+                    <g.icon className="h-5 w-5" />
+                  </div>
+                  <h3 className="font-display text-xl font-bold transition-colors duration-300">
+                    {g.title}
+                  </h3>
+                </div>
+                <ul className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                  {g.items.map((i) => (
+                    <li
+                      key={i}
+                      className="flex items-center gap-2 text-sm text-muted-foreground"
+                    >
+                      <span className="h-1.5 w-1.5 rounded-full bg-leaf shrink-0" />{" "}
+                      <span>{i}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           ))}
         </div>
