@@ -303,9 +303,29 @@ export default function PrivacyPolicy() {
                   className="text-leaf hover:underline"
                 >
                   privacy@biorefiners.com
+                </a>{" "}
+                /{" "}
+                <a
+                  href="mailto:info@biorefiners.com"
+                  className="text-leaf hover:underline"
+                >
+                  info@biorefiners.com
                 </a>
               </p>
-              <p>Address: Bengaluru, Karnataka, India</p>
+              <p>
+                Phone:{" "}
+                <a
+                  href="tel:+919676563991"
+                  className="text-leaf hover:underline"
+                >
+                  +91 9676563991
+                </a>
+              </p>
+              <p>
+                Address: Unit No: 303 B, 3rd Floor, New Mark House, Plot No: 56,
+                Patrika Nagar, Madhapur Village, Sherlingampally Mandal,
+                Hyderabad - 500081.
+              </p>
             </div>
           </div>
 

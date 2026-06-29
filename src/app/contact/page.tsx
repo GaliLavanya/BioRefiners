@@ -9,6 +9,9 @@ import {
   Landmark,
   TrendingUp,
   Leaf,
+  Mail,
+  Phone,
+  MapPin,
 } from "lucide-react";
 import { useState, useEffect } from "react";
 
@@ -156,20 +159,69 @@ export default function Contact() {
 
       <Section>
         <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
-          <div>
-            <h3 className="font-display text-xl font-semibold">
-              I'm interested in…
-            </h3>
-            <div className="mt-4 grid grid-cols-2 gap-2">
-              {REASONS.map((r) => (
-                <div
-                  key={r.label}
-                  className="flex items-center gap-2 rounded-xl border border-border bg-card p-3 text-sm"
-                >
-                  <r.icon className="h-4 w-4 text-leaf" />
-                  {r.label}
+          <div className="space-y-8">
+            <div>
+              <h3 className="font-display text-xl font-semibold">
+                I'm interested in…
+              </h3>
+              <div className="mt-4 grid grid-cols-2 gap-2">
+                {REASONS.map((r) => (
+                  <div
+                    key={r.label}
+                    className="flex items-center gap-2 rounded-xl border border-border bg-card p-3 text-sm"
+                  >
+                    <r.icon className="h-4 w-4 text-leaf" />
+                    {r.label}
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="border-t border-border/60 pt-8">
+              <h3 className="font-display text-xl font-semibold">
+                Direct Contact
+              </h3>
+              <div className="mt-4 space-y-4">
+                <div className="flex items-start gap-3 text-sm">
+                  <MapPin className="h-5 w-5 text-leaf shrink-0 mt-0.5" />
+                  <div>
+                    <p className="font-medium text-foreground">
+                      Office Address
+                    </p>
+                    <p className="text-muted-foreground mt-0.5 leading-relaxed">
+                      Unit No: 303 B, 3rd Floor, New Mark House, Plot No: 56,
+                      Patrika Nagar, Madhapur Village, Sherlingampally Mandal,
+                      Hyderabad - 500081.
+                    </p>
+                  </div>
                 </div>
-              ))}
+
+                <div className="flex items-start gap-3 text-sm">
+                  <Mail className="h-5 w-5 text-leaf shrink-0 mt-0.5" />
+                  <div>
+                    <p className="font-medium text-foreground">Email Us</p>
+                    <a
+                      href="mailto:info@biorefiners.com"
+                      className="text-muted-foreground hover:text-leaf transition-colors mt-0.5 block"
+                    >
+                      info@biorefiners.com
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3 text-sm">
+                  <Phone className="h-5 w-5 text-leaf shrink-0 mt-0.5" />
+                  <div>
+                    <p className="font-medium text-foreground">Call Us</p>
+                    <a
+                      href="tel:+919676563991"
+                      className="text-muted-foreground hover:text-leaf transition-colors mt-0.5 block"
+                    >
+                      +91 9676563991
+                    </a>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
 

@@ -93,15 +93,30 @@ export default function Careers() {
             </div>
           ))}
         </div>
-        <p className="mt-12 text-center text-sm text-muted-foreground">
-          Send your CV to{" "}
-          <a
-            href="mailto:careers@biorefiners.com"
-            className="font-semibold text-leaf hover:underline"
-          >
-            careers@biorefiners.com
-          </a>
-        </p>
+        <div className="mt-12 text-center text-sm text-muted-foreground space-y-2">
+          <p>
+            Send your CV to{" "}
+            <a
+              href="mailto:careers@biorefiners.com"
+              className="font-semibold text-leaf hover:underline"
+            >
+              careers@biorefiners.com
+            </a>
+          </p>
+          <p className="text-xs">
+            For general inquiries:{" "}
+            <a
+              href="mailto:info@biorefiners.com"
+              className="text-leaf hover:underline"
+            >
+              info@biorefiners.com
+            </a>{" "}
+            |{" "}
+            <a href="tel:+919676563991" className="text-leaf hover:underline">
+              +91 9676563991
+            </a>
+          </p>
+        </div>
       </Section>
     </>
   );

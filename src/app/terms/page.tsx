@@ -275,8 +275,8 @@ export default function TermsOfService() {
               enforced in accordance with the laws of India. Any dispute,
               controversy, or litigation arising from your access to our
               portals, products, or contracts shall be subject to the exclusive
-              jurisdiction of the state and federal courts located in Bengaluru,
-              Karnataka, India.
+              jurisdiction of the state and federal courts located in Hyderabad,
+              Telangana, India.
             </p>
           </div>
 
@@ -313,9 +313,29 @@ export default function TermsOfService() {
                   className="text-leaf hover:underline"
                 >
                   legal@biorefiners.com
+                </a>{" "}
+                /{" "}
+                <a
+                  href="mailto:info@biorefiners.com"
+                  className="text-leaf hover:underline"
+                >
+                  info@biorefiners.com
                 </a>
               </p>
-              <p>Address: Bengaluru, Karnataka, India</p>
+              <p>
+                Phone:{" "}
+                <a
+                  href="tel:+919676563991"
+                  className="text-leaf hover:underline"
+                >
+                  +91 9676563991
+                </a>
+              </p>
+              <p>
+                Address: Unit No: 303 B, 3rd Floor, New Mark House, Plot No: 56,
+                Patrika Nagar, Madhapur Village, Sherlingampally Mandal,
+                Hyderabad - 500081.
+              </p>
             </div>
           </div>
 
