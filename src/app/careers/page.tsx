@@ -46,13 +46,34 @@ export default function Careers() {
       />
       <Section>
         {/* Careers Banner */}
-        <div className="relative mb-12 aspect-[21/9] w-full overflow-hidden rounded-3xl border border-border group hover:shadow-soft transition-all duration-300">
+        <div className="relative mb-12 max-w-4xl mx-auto aspect-[16/6] w-full overflow-hidden rounded-3xl border border-border group hover:shadow-soft transition-all duration-300">
           <img
             src={careersBanner.src}
             alt="Careers Banner"
             loading="lazy"
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.01]"
           />
+        </div>
+
+        {/* Culture / Introduction Text */}
+        <div className="max-w-3xl mx-auto text-center mb-16">
+          <h2 className="font-display text-2xl font-bold mb-4">
+            Why BioRefiners?
+          </h2>
+          <p className="text-base leading-relaxed text-muted-foreground">
+            At BioRefiners, we are on a mission to build a sustainable,
+            zero-waste future by transforming agricultural, municipal, and
+            organic waste into valuable bio-products and clean energy. We
+            believe that solving the world&apos;s greatest environmental
+            challenges requires a collaborative, innovative, and mission-driven
+            team.
+          </p>
+          <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+            Whether you are a researcher in the lab, an engineer in the field,
+            or a project manager coordinating village supply chains, you will
+            find a culture that values curiosity, action, and real-world impact.
+            Join us to build the circular economy from the ground up.
+          </p>
         </div>
 
         <SectionHeading eyebrow="Opportunities" title="Where do you fit in?" />

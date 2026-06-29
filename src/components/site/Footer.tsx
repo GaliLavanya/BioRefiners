@@ -72,12 +72,19 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-primary-foreground/60 sm:flex-row sm:items-center">
           <div>
-            © {new Date().getFullYear()} BioRefiners. All rights reserved.
+            Copyright © {new Date().getFullYear()} ReatchAll. All rights
+            reserved.
           </div>
           <div className="flex gap-6">
-            <a href="#">Privacy</a>
-            <a href="#">Terms</a>
-            <a href="#">ESG Report</a>
+            <Link href="/privacy" className="hover:text-primary-foreground">
+              Privacy
+            </Link>
+            <Link href="/terms" className="hover:text-primary-foreground">
+              Terms
+            </Link>
+            <a href="#" className="hover:text-primary-foreground">
+              ESG Report
+            </a>
           </div>
         </div>
       </div>

@@ -349,12 +349,12 @@ export default function Home() {
             </Link>
           </div>
           <div className="relative flex justify-center items-center lg:justify-end">
-            <div className="relative w-full max-w-[450px] overflow-hidden rounded-2xl border border-border bg-white/20 aspect-[2/3]">
+            <div className="relative w-full max-w-[450px] overflow-hidden rounded-2xl border border-border bg-white p-4 aspect-[2/3]">
               <img
                 src={techFlowchartImg.src}
                 alt="BioRefiners OS Technology Flowchart"
                 loading="lazy"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-contain"
               />
             </div>
           </div>

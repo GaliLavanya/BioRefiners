@@ -143,19 +143,19 @@ export default function About() {
         <div className="grid gap-6 md:grid-cols-3">
           {[
             {
-              name: "Dr. Arjan Singh",
+              name: "Rathna Babu Battula",
+              role: "Founder & CEO",
+              bio: "Serial entrepreneur with 10+ years of experience across waste management, technology, supply chain, logistics, retail, rural commerce, and EdTech. Committed to building sustainable, technology-driven solutions that transform waste into value and accelerate the circular economy.",
+            },
+            {
+              name: "Bharath Reddy Parvathreddy",
               role: "Co-Founder & CEO",
-              bio: "Former Cleantech investor with a PhD in Biochemical Engineering. 15+ years experience in green energy investments.",
+              bio: "Over 10 years of experience across construction, industrial plants, cement manufacturing, real estate, technology, rural commerce, sustainable agriculture, and rural development. Leads operations with a focus on execution, innovation, and building sustainable solutions for a circular economy.",
             },
             {
-              name: "Priya Sharma",
-              role: "Chief Technology Officer",
-              bio: "Former VP of Engineering at a leading ESG platform. Expert in IoT systems, SaaS modeling, and climate tech integrations.",
-            },
-            {
-              name: "Rajesh Verma",
-              role: "Chief Operations Officer",
-              bio: "20+ years of setting up large-scale waste management and agricultural supply chain infrastructure across India.",
+              name: "Battula Bhagya Rao",
+              role: "Co-Founder & CTO",
+              bio: "Over 10 years of experience in technology leadership, product development, project management, and CXO roles. His expertise spans supply chain, rural e-commerce, digital platforms, and enterprise solutions, driving innovation and scalable technology for sustainable growth.",
             },
           ].map((m) => (
             <div

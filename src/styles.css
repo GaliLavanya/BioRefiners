@@ -281,3 +281,50 @@
 .animate-fadeIn {
   animation: fade-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
+
+/* Hero carousel — cinematic height on desktop only (avoids iPad gap) */
+@media (min-width: 1280px) {
+  .hero-carousel {
+    min-height: calc(100svh - 4rem);
+  }
+
+  @supports (height: 100dvh) {
+    .hero-carousel {
+      min-height: calc(100dvh - 4rem);
+    }
+  }
+}
+
+.hero-carousel__scrim-left {
+  background: linear-gradient(
+    105deg,
+    oklch(0.18 0.04 160 / 0.78) 0%,
+    oklch(0.28 0.07 155 / 0.42) 38%,
+    oklch(0.38 0.09 155 / 0.1) 62%,
+    transparent 78%
+  );
+}
+
+@media (min-width: 1024px) {
+  .hero-carousel__scrim-left {
+    background: linear-gradient(
+      to bottom,
+      oklch(0.18 0.04 160 / 0.5) 0%,
+      oklch(0.22 0.05 160 / 0.35) 50%,
+      oklch(0.18 0.04 160 / 0.55) 100%
+    );
+  }
+}
+
+.hero-carousel__scrim-bottom {
+  background: linear-gradient(
+    to top,
+    oklch(0.18 0.04 160 / 0.72) 0%,
+    oklch(0.28 0.07 155 / 0.28) 32%,
+    transparent 58%
+  );
+}
+
+.hero-carousel__text-shadow {
+  text-shadow: 0 1px 2px oklch(0.14 0.03 160 / 0.45);
+}

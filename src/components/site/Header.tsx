@@ -29,7 +29,7 @@ export function Header() {
       <div className="w-full px-4 md:px-10 flex h-16 items-center justify-between gap-4">
         <Logo />
 
-        <nav className="hidden items-center gap-1 xl:gap-2 lg:flex flex-nowrap">
+        <nav className="hidden items-center gap-1 xl:gap-2 xl:flex flex-nowrap">
           {NAV.map((item) => {
             const active = pathname === item.to;
             return (
@@ -57,7 +57,7 @@ export function Header() {
           </Link>
           <button
             onClick={() => setOpen(!open)}
-            className="grid h-10 w-10 place-items-center rounded-full border border-border bg-card text-foreground lg:hidden"
+            className="grid h-10 w-10 place-items-center rounded-full border border-border bg-card text-foreground xl:hidden"
             aria-label="Toggle menu"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -66,7 +66,7 @@ export function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-border/60 bg-background lg:hidden">
+        <div className="border-t border-border/60 bg-background xl:hidden">
           <div className="container-x flex flex-col gap-1 py-3">
             {NAV.map((item) => (
               <Link
